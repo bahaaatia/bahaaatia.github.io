@@ -92,6 +92,21 @@ h1.ax-wordmark, h2.ax-section-title { color: #111312; }
     border-bottom: 1px solid currentColor; padding-bottom: 2px;
 }
 
+/* Work row with more than one film */
+.ax-row-multi .ax-row-title {
+    color: inherit; text-decoration: none;
+}
+.ax-row-multi .ax-row-title:hover {
+    text-decoration: underline; text-decoration-thickness: 3px;
+}
+.ax-row-films {
+    display: grid; gap: 16px; grid-template-columns: 1fr;
+    margin-top: 14px;
+}
+@media (min-width: 700px) { .ax-row-films { grid-template-columns: 1fr 1fr; } }
+.ax-row-film { display: block; color: inherit; text-decoration: none; }
+.ax-row-film .ax-row-img { margin-top: 0; width: 100%; }
+
 /* Behance index */
 .ax-idx {
     display: grid; grid-template-columns: 52px 64px 1fr auto; gap: 12px; align-items: center;
