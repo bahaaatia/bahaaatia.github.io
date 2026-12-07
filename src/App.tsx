@@ -66,7 +66,7 @@ const works: Work[] = [
     { n: '009', title: 'Summer Collage', cat: 'Experiment', year: '2024', href: 'https://vimeo.com/1005568426', link: 'Watch', img: summerCollage, alt: 'Bright yellow collage with flamingos' },
     { n: '010', title: 'dwd Logo Animation', cat: 'Logo animation', year: '2024', href: 'https://vimeo.com/1035888190', link: 'Watch', img: vimeoDwd, alt: 'Pink brushstroke shapes over black' },
     { n: '011', title: 'Art with dwd Agency', cat: 'Brand content', year: '2025', href: 'https://www.instagram.com/p/DJHtgt4Il4A/', link: 'Watch', img: igDwd, alt: 'Collage of padel photos and stickers' },
-    { n: '012', title: 'Making Some Art', cat: 'Experiment', year: '2025', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
+    { n: '012', title: 'ACE 50 Years', cat: 'Experiment', year: '2025', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
     { n: '013', title: 'A Little Game', cat: 'Experiment', year: '2023', href: 'https://vimeo.com/841236568', link: 'Watch', img: vimeoGame, alt: 'Neon game screen reading choose the animal' },
 ];
 
