@@ -51,7 +51,7 @@ const works: Work[] = [
         more: [{ href: 'https://vimeo.com/1253270651', label: 'Watch 2', img: vimeoBaicX55e, alt: 'BAIC X55e badge glowing on a dark background' }],
     },
     {
-        n: '002', title: 'United Nations 80 Years', cat: 'Commercial', year: '2025', href: 'https://vimeo.com/1169858896', link: 'Watch 1', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece',
+        n: '002', title: 'United Nations', cat: 'Commercial', year: '2025', href: 'https://vimeo.com/1169858896', link: 'Watch 1', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece',
         more: [
             { href: 'https://vimeo.com/1253286350', label: 'Watch 2', img: vimeoUnIntro, alt: 'Illustrated still of a woman holding cotton, from the UN podcast intro' },
             { href: 'https://vimeo.com/1253286351', label: 'Watch 3', img: vimeoUnOutro, alt: 'United Nations emblem in blue, from the UN podcast outro' },
