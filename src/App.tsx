@@ -116,7 +116,7 @@ export function App() {
                     <p className="ax-micro">Bahaa Atia©</p>
                     <p className="ax-intro-text">
                         A senior motion designer partnering with brands and agencies to create
-                        distinctive work through design, movement and creative experimentation.
+                        distinctive work through design, movement, AI video generation and creative experimentation.
                     </p>
                 </div>
             </header>
