@@ -26,6 +26,9 @@ import hours24 from './photos/hours-24.png';
 import mowarred from './photos/mowarred.png';
 import henkel from './photos/henkel.gif';
 
+// Poster for the second BAIC film, served from the Vimeo thumbnail.
+const vimeoBaicX55e = 'https://i.vimeocdn.com/video/2234646969-7206d6c297e1224e8d89b1746f647d63b967a54c0e6422bbd99d00100917e607-d_640';
+
 const collage = [
     { src: pixelGames, alt: 'Neon arcade scene from the Pixel Games campaign', h: 210 },
     { src: minimalGlow, alt: 'Glowing planet in a dark minimal scene', h: 260 },
@@ -35,10 +38,14 @@ const collage = [
     { src: igBridgestone, alt: 'Tyre on a mountain road with Arabic lettering', h: 220 },
 ];
 
-type Work = { n: string; title: string; cat: string; year: string; href: string; link: string; img: string; alt: string };
+type Extra = { href: string; label: string; img: string; alt: string };
+type Work = { n: string; title: string; cat: string; year: string; href: string; link: string; img: string; alt: string; more?: Extra[] };
 
 const works: Work[] = [
-    { n: '001', title: 'Baic', cat: 'Motion graphics', year: '2026', href: 'https://vimeo.com/1251626809', link: 'Watch', img: vimeoBaic, alt: 'White BAIC sedan lit against a dark red background' },
+    {
+        n: '001', title: 'Baic', cat: 'Motion graphics', year: '2026', href: 'https://vimeo.com/1251626809', link: 'Watch 1', img: vimeoBaic, alt: 'White BAIC sedan lit against a dark red background',
+        more: [{ href: 'https://vimeo.com/1253270651', label: 'Watch 2', img: vimeoBaicX55e, alt: 'BAIC X55e badge glowing on a dark background' }],
+    },
     { n: '002', title: 'United Nations 80 Years', cat: 'Commercial', year: '2025', href: 'https://vimeo.com/1169858896', link: 'Watch', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece' },
     { n: '003', title: 'Etlaq', cat: 'Product launch', year: '2026', href: 'https://www.instagram.com/reel/DduGRyxIiwt/', link: 'Watch', img: igEtlaq, alt: 'Dashboard over a starry sky, Etlaq launch animation' },
     { n: '004', title: 'Saudi Foundation Day', cat: 'Brand film', year: '2024', href: 'https://vimeo.com/914761392', link: 'Watch', img: vimeoFoundation, alt: 'Aged parchment frame with the year 1789' },
@@ -109,17 +116,39 @@ export function App() {
                     <h2 className="ax-section-title">Selected works</h2>
                     <span className="ax-count">(012)</span>
                 </div>
-                {works.map((w, i) => (
-                    <a key={w.n} className={`ax-row ${i % 2 ? 'ax-row-alt' : ''}`} href={w.href} target="_blank" rel="noreferrer">
-                        <span className="ax-row-head">
-                            <span className="ax-row-n">({w.n})</span>
-                            <span className="ax-row-title">{w.title}</span>
-                            <span className="ax-row-meta">{w.cat}<br />{w.year}</span>
-                        </span>
-                        <span className="ax-row-img"><img src={w.img} alt={w.alt} loading="lazy" /></span>
-                        <span className="ax-row-cta">{w.link} ↗</span>
-                    </a>
-                ))}
+                {works.map((w, i) =>
+                    w.more ? (
+                        <div key={w.n} className={`ax-row ax-row-multi ${i % 2 ? 'ax-row-alt' : ''}`}>
+                            <div className="ax-row-head">
+                                <span className="ax-row-n">({w.n})</span>
+                                <a className="ax-row-title" href={w.href} target="_blank" rel="noreferrer">{w.title}</a>
+                                <span className="ax-row-meta">{w.cat}<br />{w.year}</span>
+                            </div>
+                            <div className="ax-row-films">
+                                <a className="ax-row-film" href={w.href} target="_blank" rel="noreferrer">
+                                    <span className="ax-row-img"><img src={w.img} alt={w.alt} loading="lazy" /></span>
+                                    <span className="ax-row-cta">{w.link} ↗</span>
+                                </a>
+                                {w.more.map((m) => (
+                                    <a key={m.href} className="ax-row-film" href={m.href} target="_blank" rel="noreferrer">
+                                        <span className="ax-row-img"><img src={m.img} alt={m.alt} loading="lazy" /></span>
+                                        <span className="ax-row-cta">{m.label} ↗</span>
+                                    </a>
+                                ))}
+                            </div>
+                        </div>
+                    ) : (
+                        <a key={w.n} className={`ax-row ${i % 2 ? 'ax-row-alt' : ''}`} href={w.href} target="_blank" rel="noreferrer">
+                            <span className="ax-row-head">
+                                <span className="ax-row-n">({w.n})</span>
+                                <span className="ax-row-title">{w.title}</span>
+                                <span className="ax-row-meta">{w.cat}<br />{w.year}</span>
+                            </span>
+                            <span className="ax-row-img"><img src={w.img} alt={w.alt} loading="lazy" /></span>
+                            <span className="ax-row-cta">{w.link} ↗</span>
+                        </a>
+                    )
+                )}
             </section>
 
             <section className="ax-section">
