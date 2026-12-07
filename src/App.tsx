@@ -87,7 +87,7 @@ const index = [
 const facts = [
     { k: 'Based in', v: 'Cairo, Egypt' },
     { k: 'Experience', v: '6 years across Basmah Agency, Rawnk Agency, A Deal We Do, Nineteen84 Management, Bohemians Geeks and freelance' },
-    { k: 'Focus', v: 'Motion graphics design, animation, art direction, video editing' },
+    { k: 'Focus', v: 'Motion graphics design, animation, art direction, video editing, AI video generation' },
     { k: 'Open to', v: 'Freelance and full-time work' },
     { k: 'Clients', v: 'United Nations, Bridgestone KSA, Henkel, Saudi Foundation Day, Etlaq, dwd Creative Agency, Padel H, Pixel Games' },
     { k: 'Education', v: 'Bachelor of Laws, Al-Azhar University, 2018 - 2022' },
@@ -180,7 +180,7 @@ export function App() {
                 <div className="ax-section-head">
                     <h2 className="ax-section-title">About</h2>
                 </div>
-                <p className="ax-about-line">Motion designer with 6 years of experience crafting brand films, campaign animation and social media content for international and regional clients.</p>
+                <p className="ax-about-line">Motion graphic designer and AI video generator with 6 years of experience crafting brand films, campaign animation and social media content for international and regional clients.</p>
                 <div className="ax-facts">
                     {facts.map((f) => (
                         <div key={f.k} className="ax-fact">
