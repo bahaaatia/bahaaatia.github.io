@@ -99,7 +99,7 @@ export function App() {
         <main className="page">
             <div className="ax-topbar">
                 <span>Bahaa Atia©</span>
-                <span className="ax-topbar-mid">Motion Designer</span>
+                <span className="ax-topbar-mid">Motion Designer &amp; AI Video Generator</span>
                 <span>Cairo, EG</span>
             </div>
 
@@ -110,7 +110,7 @@ export function App() {
             </div>
 
             <header className="ax-hero">
-                <p className="ax-hero-kicker">motion designer</p>
+                <p className="ax-hero-kicker">motion designer &amp; AI video generator</p>
                 <h1 className="ax-wordmark">Bahaa<br />Atia<sup className="ax-reg">©</sup></h1>
                 <div className="ax-intro">
                     <p className="ax-micro">Bahaa Atia©</p>
