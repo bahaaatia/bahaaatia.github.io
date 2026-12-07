@@ -1,0 +1,198 @@
+import React from 'react';
+
+
+import pixelGames from './photos/pixel-games.jpg';
+import minimalGlow from './photos/minimal-glow.gif';
+import rawnakAgency from './photos/rawnak-agency.png';
+import foundationDayGif from './photos/foundation-day.gif';
+import summerCollage from './photos/vimeo-summer-collage.jpg';
+import igBridgestone from './photos/ig-bridgestone.jpg';
+import igUn from './photos/ig-un.jpg';
+import igEtlaq from './photos/ig-etlaq.jpg';
+import vimeoFoundation from './photos/vimeo-foundation.jpg';
+import vimeoRawnk from './photos/vimeo-rawnk.jpg';
+import vimeoMarketingBall from './photos/vimeo-marketing-ball.jpg';
+import igAce from './photos/ig-ace.jpg';
+import vimeoDwd from './photos/vimeo-dwd.jpg';
+import igDwd from './photos/ig-dwd.jpg';
+import igMakingArt from './photos/ig-making-art.jpg';
+import vimeoGame from './photos/vimeo-game.jpg';
+import vimeoBaic from './photos/vimeo-baic.jpg';
+import vimeoBaicX55e from './photos/vimeo-baic-x55e.jpg';
+import padelH from './photos/padel-h.jpg';
+import socialPosters from './photos/social-posters-2023.png';
+import outOfMyMind from './photos/out-of-my-mind.png';
+import transitionPresentation from './photos/transition-presentation.png';
+import hours24 from './photos/hours-24.png';
+import mowarred from './photos/mowarred.png';
+import henkel from './photos/henkel.gif';
+
+const collage = [
+    { src: pixelGames, alt: 'Neon arcade scene from the Pixel Games campaign', h: 210 },
+    { src: minimalGlow, alt: 'Glowing planet in a dark minimal scene', h: 260 },
+    { src: rawnakAgency, alt: 'Black and white illustrated character', h: 180 },
+    { src: foundationDayGif, alt: 'Sepia historical artwork with Arabic script', h: 240 },
+    { src: summerCollage, alt: 'Bright yellow collage with flamingos', h: 170 },
+    { src: igBridgestone, alt: 'Tyre on a mountain road with Arabic lettering', h: 220 },
+];
+
+type Extra = { href: string; label: string; img: string; alt: string };
+type Work = { n: string; title: string; cat: string; year: string; href: string; link: string; img: string; alt: string; more?: Extra[] };
+
+const works: Work[] = [
+    {
+        n: '001', title: 'Baic', cat: 'Motion graphics', year: '2026', href: 'https://vimeo.com/1251626809', link: 'Watch 1', img: vimeoBaic, alt: 'White BAIC sedan lit against a dark red background',
+        more: [{ href: 'https://vimeo.com/1253270651', label: 'Watch 2', img: vimeoBaicX55e, alt: 'BAIC X55e badge glowing on a dark background' }],
+    },
+    { n: '002', title: 'United Nations 80 Years', cat: 'Commercial', year: '2025', href: 'https://vimeo.com/1169858896', link: 'Watch', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece' },
+    { n: '003', title: 'Etlaq', cat: 'Product launch', year: '2026', href: 'https://www.instagram.com/reel/DduGRyxIiwt/', link: 'Watch', img: igEtlaq, alt: 'Dashboard over a starry sky, Etlaq launch animation' },
+    { n: '004', title: 'Saudi Foundation Day', cat: 'Brand film', year: '2024', href: 'https://vimeo.com/914761392', link: 'Watch', img: vimeoFoundation, alt: 'Aged parchment frame with the year 1789' },
+    { n: '005', title: 'Rawnk', cat: '2D animation', year: '2024', href: 'https://vimeo.com/919043571', link: 'Watch', img: vimeoRawnk, alt: 'Black and white illustrated character' },
+    { n: '006', title: 'Bridgestone KSA 75 Years', cat: 'Commercial', year: '2025', href: 'https://www.instagram.com/reel/DPjdELtDIhK/', link: 'Watch', img: igBridgestone, alt: 'Tyre on a mountain road with Arabic lettering' },
+    { n: '007', title: 'The Journey of the Marketing Ball', cat: 'Explainer', year: '2024', href: 'https://vimeo.com/948289984', link: 'Watch', img: vimeoMarketingBall, alt: 'Dark interface panels and icons' },
+    { n: '008', title: 'ACE, Behind the Process', cat: 'Process film', year: '2026', href: 'https://www.instagram.com/p/DdW4kDMCEc8/', link: 'Watch', img: igAce, alt: 'Dark title card reading ACE Story' },
+    { n: '009', title: 'Summer Collage', cat: 'Experiment', year: '2024', href: 'https://vimeo.com/1005568426', link: 'Watch', img: summerCollage, alt: 'Bright yellow collage with flamingos' },
+    { n: '010', title: 'dwd Logo Animation', cat: 'Logo animation', year: '2024', href: 'https://vimeo.com/1035888190', link: 'Watch', img: vimeoDwd, alt: 'Pink brushstroke shapes over black' },
+    { n: '011', title: 'Art with dwd Agency', cat: 'Brand content', year: '2025', href: 'https://www.instagram.com/p/DJHtgt4Il4A/', link: 'Watch', img: igDwd, alt: 'Collage of padel photos and stickers' },
+    { n: '012', title: 'Making Some Art', cat: 'Experiment', year: '2025', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
+    { n: '013', title: 'A Little Game', cat: 'Experiment', year: '2023', href: 'https://vimeo.com/841236568', link: 'Watch', img: vimeoGame, alt: 'Neon game screen reading choose the animal' },
+];
+
+const index = [
+    { n: '014', title: 'Padel H | Art direction & visualizing', href: 'https://www.behance.net/gallery/211357445/Padel-H-Art-direction-visualizing', img: padelH, alt: 'Padel H brand cover' },
+    { n: '015', title: 'Social Media Posters 2023', href: 'https://www.behance.net/gallery/200879987/SOCIAL-MEDIA-POSTERS-2023', img: socialPosters, alt: 'Orange poster with graffiti lettering' },
+    { n: '016', title: 'Out of my mind', href: 'https://www.behance.net/gallery/213984133/Out-of-my-mind', img: outOfMyMind, alt: 'Dark occult artwork with a horned figure' },
+    { n: '017', title: 'A Minimal Glow Art Experience', href: 'https://www.behance.net/gallery/199038425/A-Minimal-Glow-Art-Experience', img: minimalGlow, alt: 'Glowing planet in a dark scene' },
+    { n: '018', title: 'A Journey with Rawnak Agency', href: 'https://www.behance.net/gallery/196881493/A-JOURNEY-WITH-RAWNAK-AGENCY', img: rawnakAgency, alt: 'Black and white illustrated cover' },
+    { n: '019', title: 'Transition Presentation Video', href: 'https://www.behance.net/gallery/197283287/Transition-presentation-video', img: transitionPresentation, alt: 'Snowy forest from above' },
+    { n: '020', title: 'Foundation Day Video', href: 'https://www.behance.net/gallery/194716759/Foundation-Day-Video', img: foundationDayGif, alt: 'Sepia historical map artwork' },
+    { n: '021', title: 'Pixel Games Campaign', href: 'https://www.behance.net/gallery/191324921/Pixel-Games-Campaign', img: pixelGames, alt: 'Neon arcade scene' },
+    { n: '022', title: '24 Hours Campaign', href: 'https://www.behance.net/gallery/198392839/24-Hours-Campaign', img: hours24, alt: 'Blue cover with 24 Hours lettering' },
+    { n: '023', title: 'Mowarred Campain', href: 'https://www.behance.net/gallery/197351197/Mowarred-Campain', img: mowarred, alt: 'Illustrated man at a desk' },
+    { n: '024', title: 'Re Animation Henkel', href: 'https://www.behance.net/gallery/159058043/Re-Animation-Henkel', img: henkel, alt: 'Dark frame with a red square' },
+];
+
+const facts = [
+    { k: 'Based in', v: 'Cairo, Egypt' },
+    { k: 'Experience', v: '6 years across Basmah Agency, Rawnk Agency, A Deal We Do, Nineteen84 Management, Bohemians Geeks and freelance' },
+    { k: 'Focus', v: 'Motion graphics design, animation, art direction, video editing' },
+    { k: 'Open to', v: 'Freelance and full-time work' },
+    { k: 'Clients', v: 'United Nations, Bridgestone KSA, Henkel, Saudi Foundation Day, Etlaq, dwd Creative Agency, Padel H, Pixel Games' },
+    { k: 'Education', v: 'Bachelor of Laws, Al-Azhar University, 2018 - 2022' },
+    { k: 'Languages', v: 'Arabic (native), English (professional working proficiency)' },
+];
+
+export function App() {
+    return (
+        <main className="page">
+            <div className="ax-topbar">
+                <span>Bahaa Atia©</span>
+                <span className="ax-topbar-mid">Motion Designer</span>
+                <span>Cairo, EG</span>
+            </div>
+
+            <div className="ax-collage" aria-label="Frames from selected work">
+                {collage.map((c) => (
+                    <img key={c.alt} src={c.src} alt={c.alt} style={{ height: c.h }} loading="lazy" />
+                ))}
+            </div>
+
+            <header className="ax-hero">
+                <p className="ax-hero-kicker">motion designer</p>
+                <h1 className="ax-wordmark">Bahaa<br />Atia<sup className="ax-reg">©</sup></h1>
+                <div className="ax-intro">
+                    <p className="ax-micro">Bahaa Atia©</p>
+                    <p className="ax-intro-text">
+                        A senior motion designer partnering with brands and agencies to create
+                        distinctive work through design, movement and creative experimentation.
+                    </p>
+                </div>
+            </header>
+
+            <section className="ax-section">
+                <div className="ax-section-head">
+                    <h2 className="ax-section-title">Selected works</h2>
+                    <span className="ax-count">(012)</span>
+                </div>
+                {works.map((w, i) =>
+                    w.more ? (
+                        <div key={w.n} className={`ax-row ax-row-multi ${i % 2 ? 'ax-row-alt' : ''}`}>
+                            <div className="ax-row-head">
+                                <span className="ax-row-n">({w.n})</span>
+                                <a className="ax-row-title" href={w.href} target="_blank" rel="noreferrer">{w.title}</a>
+                                <span className="ax-row-meta">{w.cat}<br />{w.year}</span>
+                            </div>
+                            <div className="ax-row-films">
+                                <a className="ax-row-film" href={w.href} target="_blank" rel="noreferrer">
+                                    <span className="ax-row-img"><img src={w.img} alt={w.alt} loading="lazy" /></span>
+                                    <span className="ax-row-cta">{w.link} ↗</span>
+                                </a>
+                                {w.more.map((m) => (
+                                    <a key={m.href} className="ax-row-film" href={m.href} target="_blank" rel="noreferrer">
+                                        <span className="ax-row-img"><img src={m.img} alt={m.alt} loading="lazy" /></span>
+                                        <span className="ax-row-cta">{m.label} ↗</span>
+                                    </a>
+                                ))}
+                            </div>
+                        </div>
+                    ) : (
+                        <a key={w.n} className={`ax-row ${i % 2 ? 'ax-row-alt' : ''}`} href={w.href} target="_blank" rel="noreferrer">
+                            <span className="ax-row-head">
+                                <span className="ax-row-n">({w.n})</span>
+                                <span className="ax-row-title">{w.title}</span>
+                                <span className="ax-row-meta">{w.cat}<br />{w.year}</span>
+                            </span>
+                            <span className="ax-row-img"><img src={w.img} alt={w.alt} loading="lazy" /></span>
+                            <span className="ax-row-cta">{w.link} ↗</span>
+                        </a>
+                    )
+                )}
+            </section>
+
+            <section className="ax-section">
+                <div className="ax-section-head">
+                    <h2 className="ax-section-title">Behance index</h2>
+                    <span className="ax-count">(011)</span>
+                </div>
+                {index.map((p) => (
+                    <a key={p.n} className="ax-idx" href={p.href} target="_blank" rel="noreferrer">
+                        <span className="ax-row-n">({p.n})</span>
+                        <span className="ax-idx-thumb"><img src={p.img} alt={p.alt} loading="lazy" /></span>
+                        <span className="ax-idx-title">{p.title}</span>
+                        <span className="ax-idx-go">↗</span>
+                    </a>
+                ))}
+            </section>
+
+            <section className="ax-section ax-about">
+                <div className="ax-section-head">
+                    <h2 className="ax-section-title">About</h2>
+                </div>
+                <p className="ax-about-line">Motion designer with 6 years of experience crafting brand films, campaign animation and social media content for international and regional clients.</p>
+                <div className="ax-facts">
+                    {facts.map((f) => (
+                        <div key={f.k} className="ax-fact">
+                            <span className="ax-micro">{f.k}</span>
+                            <span className="ax-fact-v">{f.v}</span>
+                        </div>
+                    ))}
+                </div>
+            </section>
+
+            <a className="ax-talk" href="https://wa.me/201011892745" target="_blank" rel="noreferrer">
+                <span className="ax-micro">Message me directly, fastest way is WhatsApp</span>
+                <span className="ax-talk-big">Let&rsquo;s talk ↗</span>
+            </a>
+
+            <footer className="ax-footer">
+                <span>© 2026 Bahaa Atia</span>
+                <span className="ax-footer-links">
+                    <a href="https://www.behance.net/bahaaatia" target="_blank" rel="noreferrer">Behance</a>|
+                    <a href="https://vimeo.com/user119618855" target="_blank" rel="noreferrer">Vimeo</a>|
+                    <a href="https://www.instagram.com/bahaa_atia_/" target="_blank" rel="noreferrer">Instagram</a>
+                </span>
+            </footer>
+            <p className="closing">24 pieces, work checked 29 Nov 2026. Videos open on Vimeo and Instagram; projects open on Behance.</p>
+        </main>
+    );
+}
