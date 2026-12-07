@@ -29,6 +29,10 @@ import henkel from './photos/henkel.gif';
 // Poster for the second BAIC film, served from the Vimeo thumbnail.
 const vimeoBaicX55e = 'https://i.vimeocdn.com/video/2234646969-7206d6c297e1224e8d89b1746f647d63b967a54c0e6422bbd99d00100917e607-d_640';
 
+// Posters for the UN podcast intro and outro films, served from the Vimeo thumbnails.
+const vimeoUnIntro = 'https://i.vimeocdn.com/video/2234667824-bcb3202b1583febce2109e82c0eb84601fe7be8711508a2222f6649448c46bc3-d_640';
+const vimeoUnOutro = 'https://i.vimeocdn.com/video/2234667686-67fcd61d51eb8fda564cb4752144c27fd217e0a1b27f6c405bfef959bcac8bba-d_640';
+
 const collage = [
     { src: pixelGames, alt: 'Neon arcade scene from the Pixel Games campaign', h: 210 },
     { src: minimalGlow, alt: 'Glowing planet in a dark minimal scene', h: 260 },
@@ -46,7 +50,13 @@ const works: Work[] = [
         n: '001', title: 'Baic', cat: 'Motion graphics', year: '2026', href: 'https://vimeo.com/1251626809', link: 'Watch 1', img: vimeoBaic, alt: 'White BAIC sedan lit against a dark red background',
         more: [{ href: 'https://vimeo.com/1253270651', label: 'Watch 2', img: vimeoBaicX55e, alt: 'BAIC X55e badge glowing on a dark background' }],
     },
-    { n: '002', title: 'United Nations 80 Years', cat: 'Commercial', year: '2025', href: 'https://vimeo.com/1169858896', link: 'Watch', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece' },
+    {
+        n: '002', title: 'United Nations 80 Years', cat: 'Commercial', year: '2025', href: 'https://vimeo.com/1169858896', link: 'Watch 1', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece',
+        more: [
+            { href: 'https://vimeo.com/1253286350', label: 'Watch 2', img: vimeoUnIntro, alt: 'Illustrated still of a woman holding cotton, from the UN podcast intro' },
+            { href: 'https://vimeo.com/1253286351', label: 'Watch 3', img: vimeoUnOutro, alt: 'United Nations emblem in blue, from the UN podcast outro' },
+        ],
+    },
     { n: '003', title: 'Etlaq', cat: 'Product launch', year: '2026', href: 'https://www.instagram.com/reel/DduGRyxIiwt/', link: 'Watch', img: igEtlaq, alt: 'Dashboard over a starry sky, Etlaq launch animation' },
     { n: '004', title: 'Saudi Foundation Day', cat: 'Brand film', year: '2024', href: 'https://vimeo.com/914761392', link: 'Watch', img: vimeoFoundation, alt: 'Aged parchment frame with the year 1789' },
     { n: '005', title: 'Rawnk', cat: '2D animation', year: '2024', href: 'https://vimeo.com/919043571', link: 'Watch', img: vimeoRawnk, alt: 'Black and white illustrated character' },
