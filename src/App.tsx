@@ -56,10 +56,30 @@ type Work = { n: string; title: string; cat: string; href: string; link: string;
 type Billboard = { n: string; title: string; cat: string; href: string; img: string; alt: string };
 
 const billboards: Billboard[] = [
-    { n: '017', title: 'Billboard 01', cat: 'Billboard', href: 'https://www.instagram.com/reel/DeH0U4zIl0K/', img: igBillboard1, alt: 'BAIC billboard over a Cairo street at night, two cars either side of an X' },
-    { n: '018', title: 'Billboard 02', cat: 'Billboard', href: 'https://www.instagram.com/reel/DK4M7shIY-b/', img: igBillboard2, alt: 'Sella Heights billboard over a road with traffic' },
-    { n: '019', title: 'Billboard 03', cat: 'Billboard', href: 'https://www.instagram.com/reel/DJo9uWpoILI/', img: igBillboard3, alt: 'Red billboard reading Never mind at dusk, cars below' },
+    { n: '003', title: 'Billboard 01', cat: 'Billboard', href: 'https://www.instagram.com/reel/DeH0U4zIl0K/', img: igBillboard1, alt: 'BAIC billboard over a Cairo street at night, two cars either side of an X' },
+    { n: '004', title: 'Billboard 02', cat: 'Billboard', href: 'https://www.instagram.com/reel/DK4M7shIY-b/', img: igBillboard2, alt: 'Sella Heights billboard over a road with traffic' },
+    { n: '005', title: 'Billboard 03', cat: 'Billboard', href: 'https://www.instagram.com/reel/DJo9uWpoILI/', img: igBillboard3, alt: 'Red billboard reading Never mind at dusk, cars below' },
 ];
+
+const billboardBlock = (
+    <>
+        <div className="ax-section-head ax-subhead">
+            <h2 className="ax-section-title">Billboard</h2>
+            <span className="ax-count">(003)</span>
+        </div>
+        {billboards.map((b, i) => (
+            <a key={b.n} className={`ax-row ax-row-billboard ${i % 2 ? 'ax-row-alt' : ''}`} href={b.href} target="_blank" rel="noreferrer">
+                <span className="ax-row-head">
+                    <span className="ax-row-n">({b.n})</span>
+                    <span className="ax-row-title">{b.title}</span>
+                    <span className="ax-row-meta">{b.cat}</span>
+                </span>
+                <span className="ax-row-img"><img src={b.img} alt={b.alt} loading="lazy" /></span>
+                <span className="ax-row-cta">Watch ↗</span>
+            </a>
+        ))}
+    </>
+);
 
 const works: Work[] = [
     {
@@ -73,20 +93,20 @@ const works: Work[] = [
             { href: 'https://vimeo.com/1253286351', label: 'Watch 3', img: vimeoUnOutro, alt: 'United Nations emblem in blue, from the UN podcast outro' },
         ],
     },
-    { n: '003', title: 'El Mouled El Nabawy', cat: 'Cultural film', href: 'https://vimeo.com/1253558655', link: 'Watch', img: vimeoMouled, alt: 'Black and white frame of a tanoura dancer spinning in front of a crowd' },
-    { n: '004', title: 'Etlaq', cat: 'Product launch', href: 'https://www.instagram.com/reel/DduGRyxIiwt/', link: 'Watch', img: igEtlaq, alt: 'Dashboard over a starry sky, Etlaq launch animation' },
-    { n: '005', title: 'Saudi Foundation Day', cat: 'Brand film', href: 'https://vimeo.com/914761392', link: 'Watch', img: vimeoFoundation, alt: 'Aged parchment frame with the year 1789' },
-    { n: '006', title: 'El Brief El Mokheef', cat: 'Logo animation', href: 'https://vimeo.com/1253549618', link: 'Watch', img: vimeoBrief, alt: 'Black graffiti-style logo mark on red with white speed lines' },
-    { n: '007', title: 'Rawnk', cat: '2D animation', href: 'https://vimeo.com/919043571', link: 'Watch', img: vimeoRawnk, alt: 'Black and white illustrated character' },
-    { n: '008', title: 'Bridgestone KSA 75 Years', cat: 'Commercial', href: 'https://www.instagram.com/reel/DPjdELtDIhK/', link: 'Watch', img: igBridgestone, alt: 'Tyre on a mountain road with Arabic lettering' },
-    { n: '009', title: 'The Journey of the Marketing Ball', cat: 'Explainer', href: 'https://vimeo.com/948289984', link: 'Watch', img: vimeoMarketingBall, alt: 'Dark interface panels and icons' },
-    { n: '010', title: 'ACE, Behind the Process', cat: 'Process film', href: 'https://www.instagram.com/p/DdW4kDMCEc8/', link: 'Watch', img: igAce, alt: 'Dark title card reading ACE Story' },
-    { n: '011', title: 'Summer Collage', cat: 'Experiment', href: 'https://vimeo.com/1005568426', link: 'Watch', img: summerCollage, alt: 'Bright yellow collage with flamingos' },
-    { n: '012', title: 'dwd Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1035888190', link: 'Watch', img: vimeoDwd, alt: 'Pink brushstroke shapes over black' },
-    { n: '013', title: 'Art with dwd Agency', cat: 'Brand content', href: 'https://www.instagram.com/p/DJHtgt4Il4A/', link: 'Watch', img: igDwd, alt: 'Collage of padel photos and stickers' },
-    { n: '014', title: 'ACE 50 Years', cat: 'Experiment', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
-    { n: '015', title: 'A Little Game', cat: 'Experiment', href: 'https://vimeo.com/841236568', link: 'Watch', img: vimeoGame, alt: 'Neon game screen reading choose the animal' },
-    { n: '016', title: 'BGK Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1253551021', link: 'Watch', img: vimeoBgk, alt: 'White letterforms on black, from the BGK logo animation' },
+    { n: '006', title: 'El Mouled El Nabawy', cat: 'Cultural film', href: 'https://vimeo.com/1253558655', link: 'Watch', img: vimeoMouled, alt: 'Black and white frame of a tanoura dancer spinning in front of a crowd' },
+    { n: '007', title: 'Etlaq', cat: 'Product launch', href: 'https://www.instagram.com/reel/DduGRyxIiwt/', link: 'Watch', img: igEtlaq, alt: 'Dashboard over a starry sky, Etlaq launch animation' },
+    { n: '008', title: 'Saudi Foundation Day', cat: 'Brand film', href: 'https://vimeo.com/914761392', link: 'Watch', img: vimeoFoundation, alt: 'Aged parchment frame with the year 1789' },
+    { n: '009', title: 'El Brief El Mokheef', cat: 'Logo animation', href: 'https://vimeo.com/1253549618', link: 'Watch', img: vimeoBrief, alt: 'Black graffiti-style logo mark on red with white speed lines' },
+    { n: '010', title: 'Rawnk', cat: '2D animation', href: 'https://vimeo.com/919043571', link: 'Watch', img: vimeoRawnk, alt: 'Black and white illustrated character' },
+    { n: '011', title: 'Bridgestone KSA 75 Years', cat: 'Commercial', href: 'https://www.instagram.com/reel/DPjdELtDIhK/', link: 'Watch', img: igBridgestone, alt: 'Tyre on a mountain road with Arabic lettering' },
+    { n: '012', title: 'The Journey of the Marketing Ball', cat: 'Explainer', href: 'https://vimeo.com/948289984', link: 'Watch', img: vimeoMarketingBall, alt: 'Dark interface panels and icons' },
+    { n: '013', title: 'ACE, Behind the Process', cat: 'Process film', href: 'https://www.instagram.com/p/DdW4kDMCEc8/', link: 'Watch', img: igAce, alt: 'Dark title card reading ACE Story' },
+    { n: '014', title: 'Summer Collage', cat: 'Experiment', href: 'https://vimeo.com/1005568426', link: 'Watch', img: summerCollage, alt: 'Bright yellow collage with flamingos' },
+    { n: '015', title: 'dwd Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1035888190', link: 'Watch', img: vimeoDwd, alt: 'Pink brushstroke shapes over black' },
+    { n: '016', title: 'Art with dwd Agency', cat: 'Brand content', href: 'https://www.instagram.com/p/DJHtgt4Il4A/', link: 'Watch', img: igDwd, alt: 'Collage of padel photos and stickers' },
+    { n: '017', title: 'ACE 50 Years', cat: 'Experiment', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
+    { n: '018', title: 'A Little Game', cat: 'Experiment', href: 'https://vimeo.com/841236568', link: 'Watch', img: vimeoGame, alt: 'Neon game screen reading choose the animal' },
+    { n: '019', title: 'BGK Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1253551021', link: 'Watch', img: vimeoBgk, alt: 'White letterforms on black, from the BGK logo animation' },
 ];
 
 const index = [
@@ -145,8 +165,9 @@ export function App() {
                     <h2 className="ax-section-title">Selected works</h2>
                     <span className="ax-count">(016)</span>
                 </div>
-                {works.map((w, i) =>
-                    w.more ? (
+                {works.map((w, i) => (
+                    <React.Fragment key={w.n}>
+                    {w.more ? (
                         <div key={w.n} className={`ax-row ax-row-multi ${i % 2 ? 'ax-row-alt' : ''}`}>
                             <div className="ax-row-head">
                                 <span className="ax-row-n">({w.n})</span>
@@ -176,25 +197,9 @@ export function App() {
                             <span className="ax-row-img"><img src={w.img} alt={w.alt} loading="lazy" /></span>
                             <span className="ax-row-cta">{w.link} ↗</span>
                         </a>
-                    )
-                )}
-            </section>
-
-            <section className="ax-section">
-                <div className="ax-section-head">
-                    <h2 className="ax-section-title">Billboard</h2>
-                    <span className="ax-count">(003)</span>
-                </div>
-                {billboards.map((b, i) => (
-                    <a key={b.n} className={`ax-row ax-row-billboard ${i % 2 ? 'ax-row-alt' : ''}`} href={b.href} target="_blank" rel="noreferrer">
-                        <span className="ax-row-head">
-                            <span className="ax-row-n">({b.n})</span>
-                            <span className="ax-row-title">{b.title}</span>
-                            <span className="ax-row-meta">{b.cat}</span>
-                        </span>
-                        <span className="ax-row-img"><img src={b.img} alt={b.alt} loading="lazy" /></span>
-                        <span className="ax-row-cta">Watch ↗</span>
-                    </a>
+                    )}
+                    {i === 1 && billboardBlock}
+                    </React.Fragment>
                 ))}
             </section>
 
