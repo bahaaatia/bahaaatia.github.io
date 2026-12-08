@@ -33,6 +33,10 @@ const vimeoBaicX55e = 'https://i.vimeocdn.com/video/2234646969-7206d6c297e1224e8
 const vimeoUnIntro = 'https://i.vimeocdn.com/video/2234667824-bcb3202b1583febce2109e82c0eb84601fe7be8711508a2222f6649448c46bc3-d_640';
 const vimeoUnOutro = 'https://i.vimeocdn.com/video/2234667686-67fcd61d51eb8fda564cb4752144c27fd217e0a1b27f6c405bfef959bcac8bba-d_640';
 
+// Posters for the two new logo pieces, served from the Vimeo thumbnails.
+const vimeoBrief = 'https://i.vimeocdn.com/video/2235062653-b0eba3b39373d1262a9b9fcac6fd9970f587c92fad87f5b4ca7541752b49c436-d_640';
+const vimeoBgk = 'https://i.vimeocdn.com/video/2235064028-eb82311e2b1175ba19629c8fc39425648f4d66ed5bb61761f0c96caa9d11860a-d_640';
+
 const collage = [
     { src: pixelGames, alt: 'Neon arcade scene from the Pixel Games campaign', h: 210 },
     { src: minimalGlow, alt: 'Glowing planet in a dark minimal scene', h: 260 },
@@ -68,20 +72,22 @@ const works: Work[] = [
     { n: '011', title: 'Art with dwd Agency', cat: 'Brand content', href: 'https://www.instagram.com/p/DJHtgt4Il4A/', link: 'Watch', img: igDwd, alt: 'Collage of padel photos and stickers' },
     { n: '012', title: 'ACE 50 Years', cat: 'Experiment', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
     { n: '013', title: 'A Little Game', cat: 'Experiment', href: 'https://vimeo.com/841236568', link: 'Watch', img: vimeoGame, alt: 'Neon game screen reading choose the animal' },
+    { n: '014', title: 'El Brief El Eokheef', cat: 'Logo animation', href: 'https://vimeo.com/1253549618', link: 'Watch', img: vimeoBrief, alt: 'Black graffiti-style logo mark on red with white speed lines' },
+    { n: '015', title: 'BGK Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1253551021', link: 'Watch', img: vimeoBgk, alt: 'White letterforms on black, from the BGK logo animation' },
 ];
 
 const index = [
-    { n: '014', title: 'Padel H | Art direction & visualizing', href: 'https://www.behance.net/gallery/211357445/Padel-H-Art-direction-visualizing', img: padelH, alt: 'Padel H brand cover' },
-    { n: '015', title: 'Social Media Posters 2023', href: 'https://www.behance.net/gallery/200879987/SOCIAL-MEDIA-POSTERS-2023', img: socialPosters, alt: 'Orange poster with graffiti lettering' },
-    { n: '016', title: 'Out of my mind', href: 'https://www.behance.net/gallery/213984133/Out-of-my-mind', img: outOfMyMind, alt: 'Dark occult artwork with a horned figure' },
-    { n: '017', title: 'A Minimal Glow Art Experience', href: 'https://www.behance.net/gallery/199038425/A-Minimal-Glow-Art-Experience', img: minimalGlow, alt: 'Glowing planet in a dark scene' },
-    { n: '018', title: 'A Journey with Rawnak Agency', href: 'https://www.behance.net/gallery/196881493/A-JOURNEY-WITH-RAWNAK-AGENCY', img: rawnakAgency, alt: 'Black and white illustrated cover' },
-    { n: '019', title: 'Transition Presentation Video', href: 'https://www.behance.net/gallery/197283287/Transition-presentation-video', img: transitionPresentation, alt: 'Snowy forest from above' },
-    { n: '020', title: 'Foundation Day Video', href: 'https://www.behance.net/gallery/194716759/Foundation-Day-Video', img: foundationDayGif, alt: 'Sepia historical map artwork' },
-    { n: '021', title: 'Pixel Games Campaign', href: 'https://www.behance.net/gallery/191324921/Pixel-Games-Campaign', img: pixelGames, alt: 'Neon arcade scene' },
-    { n: '022', title: '24 Hours Campaign', href: 'https://www.behance.net/gallery/198392839/24-Hours-Campaign', img: hours24, alt: 'Blue cover with 24 Hours lettering' },
-    { n: '023', title: 'Mowarred Campain', href: 'https://www.behance.net/gallery/197351197/Mowarred-Campain', img: mowarred, alt: 'Illustrated man at a desk' },
-    { n: '024', title: 'Re Animation Henkel', href: 'https://www.behance.net/gallery/159058043/Re-Animation-Henkel', img: henkel, alt: 'Dark frame with a red square' },
+    { n: '016', title: 'Padel H | Art direction & visualizing', href: 'https://www.behance.net/gallery/211357445/Padel-H-Art-direction-visualizing', img: padelH, alt: 'Padel H brand cover' },
+    { n: '017', title: 'Social Media Posters 2023', href: 'https://www.behance.net/gallery/200879987/SOCIAL-MEDIA-POSTERS-2023', img: socialPosters, alt: 'Orange poster with graffiti lettering' },
+    { n: '018', title: 'Out of my mind', href: 'https://www.behance.net/gallery/213984133/Out-of-my-mind', img: outOfMyMind, alt: 'Dark occult artwork with a horned figure' },
+    { n: '019', title: 'A Minimal Glow Art Experience', href: 'https://www.behance.net/gallery/199038425/A-Minimal-Glow-Art-Experience', img: minimalGlow, alt: 'Glowing planet in a dark scene' },
+    { n: '020', title: 'A Journey with Rawnak Agency', href: 'https://www.behance.net/gallery/196881493/A-JOURNEY-WITH-RAWNAK-AGENCY', img: rawnakAgency, alt: 'Black and white illustrated cover' },
+    { n: '021', title: 'Transition Presentation Video', href: 'https://www.behance.net/gallery/197283287/Transition-presentation-video', img: transitionPresentation, alt: 'Snowy forest from above' },
+    { n: '022', title: 'Foundation Day Video', href: 'https://www.behance.net/gallery/194716759/Foundation-Day-Video', img: foundationDayGif, alt: 'Sepia historical map artwork' },
+    { n: '023', title: 'Pixel Games Campaign', href: 'https://www.behance.net/gallery/191324921/Pixel-Games-Campaign', img: pixelGames, alt: 'Neon arcade scene' },
+    { n: '024', title: '24 Hours Campaign', href: 'https://www.behance.net/gallery/198392839/24-Hours-Campaign', img: hours24, alt: 'Blue cover with 24 Hours lettering' },
+    { n: '025', title: 'Mowarred Campain', href: 'https://www.behance.net/gallery/197351197/Mowarred-Campain', img: mowarred, alt: 'Illustrated man at a desk' },
+    { n: '026', title: 'Re Animation Henkel', href: 'https://www.behance.net/gallery/159058043/Re-Animation-Henkel', img: henkel, alt: 'Dark frame with a red square' },
 ];
 
 const facts = [
@@ -124,7 +130,7 @@ export function App() {
             <section className="ax-section">
                 <div className="ax-section-head">
                     <h2 className="ax-section-title">Selected works</h2>
-                    <span className="ax-count">(012)</span>
+                    <span className="ax-count">(015)</span>
                 </div>
                 {works.map((w, i) =>
                     w.more ? (
@@ -204,7 +210,7 @@ export function App() {
                     <a href="https://www.instagram.com/bahaa_atia_/" target="_blank" rel="noreferrer">Instagram</a>
                 </span>
             </footer>
-            <p className="closing">24 pieces, work checked 29 Nov 2026. Videos open on Vimeo and Instagram; projects open on Behance.</p>
+            <p className="closing">26 pieces, work checked 29 Nov 2026. Videos open on Vimeo and Instagram; projects open on Behance.</p>
         </main>
     );
 }
