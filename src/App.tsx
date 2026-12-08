@@ -25,6 +25,9 @@ import transitionPresentation from './photos/transition-presentation.png';
 import hours24 from './photos/hours-24.png';
 import mowarred from './photos/mowarred.png';
 import henkel from './photos/henkel.gif';
+import igBillboard1 from './photos/ig-billboard-1.jpg';
+import igBillboard2 from './photos/ig-billboard-2.jpg';
+import igBillboard3 from './photos/ig-billboard-3.jpg';
 
 // Poster for the second BAIC film, served from the Vimeo thumbnail.
 const vimeoBaicX55e = 'https://i.vimeocdn.com/video/2234646969-7206d6c297e1224e8d89b1746f647d63b967a54c0e6422bbd99d00100917e607-d_640';
@@ -49,6 +52,14 @@ const collage = [
 
 type Extra = { href: string; label: string; img: string; alt: string };
 type Work = { n: string; title: string; cat: string; href: string; link: string; img: string; alt: string; more?: Extra[] };
+
+type Billboard = { n: string; title: string; cat: string; href: string; img: string; alt: string };
+
+const billboards: Billboard[] = [
+    { n: '017', title: 'Billboard 01', cat: 'Billboard', href: 'https://www.instagram.com/reel/DeH0U4zIl0K/', img: igBillboard1, alt: 'BAIC billboard over a Cairo street at night, two cars either side of an X' },
+    { n: '018', title: 'Billboard 02', cat: 'Billboard', href: 'https://www.instagram.com/reel/DK4M7shIY-b/', img: igBillboard2, alt: 'Sella Heights billboard over a road with traffic' },
+    { n: '019', title: 'Billboard 03', cat: 'Billboard', href: 'https://www.instagram.com/reel/DJo9uWpoILI/', img: igBillboard3, alt: 'Red billboard reading Never mind at dusk, cars below' },
+];
 
 const works: Work[] = [
     {
@@ -79,17 +90,17 @@ const works: Work[] = [
 ];
 
 const index = [
-    { n: '017', title: 'Padel H | Art direction & visualizing', href: 'https://www.behance.net/gallery/211357445/Padel-H-Art-direction-visualizing', img: padelH, alt: 'Padel H brand cover' },
-    { n: '018', title: 'Social Media Posters 2023', href: 'https://www.behance.net/gallery/200879987/SOCIAL-MEDIA-POSTERS-2023', img: socialPosters, alt: 'Orange poster with graffiti lettering' },
-    { n: '019', title: 'Out of my mind', href: 'https://www.behance.net/gallery/213984133/Out-of-my-mind', img: outOfMyMind, alt: 'Dark occult artwork with a horned figure' },
-    { n: '020', title: 'A Minimal Glow Art Experience', href: 'https://www.behance.net/gallery/199038425/A-Minimal-Glow-Art-Experience', img: minimalGlow, alt: 'Glowing planet in a dark scene' },
-    { n: '021', title: 'A Journey with Rawnak Agency', href: 'https://www.behance.net/gallery/196881493/A-JOURNEY-WITH-RAWNAK-AGENCY', img: rawnakAgency, alt: 'Black and white illustrated cover' },
-    { n: '022', title: 'Transition Presentation Video', href: 'https://www.behance.net/gallery/197283287/Transition-presentation-video', img: transitionPresentation, alt: 'Snowy forest from above' },
-    { n: '023', title: 'Foundation Day Video', href: 'https://www.behance.net/gallery/194716759/Foundation-Day-Video', img: foundationDayGif, alt: 'Sepia historical map artwork' },
-    { n: '024', title: 'Pixel Games Campaign', href: 'https://www.behance.net/gallery/191324921/Pixel-Games-Campaign', img: pixelGames, alt: 'Neon arcade scene' },
-    { n: '025', title: '24 Hours Campaign', href: 'https://www.behance.net/gallery/198392839/24-Hours-Campaign', img: hours24, alt: 'Blue cover with 24 Hours lettering' },
-    { n: '026', title: 'Mowarred Campain', href: 'https://www.behance.net/gallery/197351197/Mowarred-Campain', img: mowarred, alt: 'Illustrated man at a desk' },
-    { n: '027', title: 'Re Animation Henkel', href: 'https://www.behance.net/gallery/159058043/Re-Animation-Henkel', img: henkel, alt: 'Dark frame with a red square' },
+    { n: '020', title: 'Padel H | Art direction & visualizing', href: 'https://www.behance.net/gallery/211357445/Padel-H-Art-direction-visualizing', img: padelH, alt: 'Padel H brand cover' },
+    { n: '021', title: 'Social Media Posters 2023', href: 'https://www.behance.net/gallery/200879987/SOCIAL-MEDIA-POSTERS-2023', img: socialPosters, alt: 'Orange poster with graffiti lettering' },
+    { n: '022', title: 'Out of my mind', href: 'https://www.behance.net/gallery/213984133/Out-of-my-mind', img: outOfMyMind, alt: 'Dark occult artwork with a horned figure' },
+    { n: '023', title: 'A Minimal Glow Art Experience', href: 'https://www.behance.net/gallery/199038425/A-Minimal-Glow-Art-Experience', img: minimalGlow, alt: 'Glowing planet in a dark scene' },
+    { n: '024', title: 'A Journey with Rawnak Agency', href: 'https://www.behance.net/gallery/196881493/A-JOURNEY-WITH-RAWNAK-AGENCY', img: rawnakAgency, alt: 'Black and white illustrated cover' },
+    { n: '025', title: 'Transition Presentation Video', href: 'https://www.behance.net/gallery/197283287/Transition-presentation-video', img: transitionPresentation, alt: 'Snowy forest from above' },
+    { n: '026', title: 'Foundation Day Video', href: 'https://www.behance.net/gallery/194716759/Foundation-Day-Video', img: foundationDayGif, alt: 'Sepia historical map artwork' },
+    { n: '027', title: 'Pixel Games Campaign', href: 'https://www.behance.net/gallery/191324921/Pixel-Games-Campaign', img: pixelGames, alt: 'Neon arcade scene' },
+    { n: '028', title: '24 Hours Campaign', href: 'https://www.behance.net/gallery/198392839/24-Hours-Campaign', img: hours24, alt: 'Blue cover with 24 Hours lettering' },
+    { n: '029', title: 'Mowarred Campain', href: 'https://www.behance.net/gallery/197351197/Mowarred-Campain', img: mowarred, alt: 'Illustrated man at a desk' },
+    { n: '030', title: 'Re Animation Henkel', href: 'https://www.behance.net/gallery/159058043/Re-Animation-Henkel', img: henkel, alt: 'Dark frame with a red square' },
 ];
 
 const facts = [
@@ -171,6 +182,24 @@ export function App() {
 
             <section className="ax-section">
                 <div className="ax-section-head">
+                    <h2 className="ax-section-title">Billboard</h2>
+                    <span className="ax-count">(003)</span>
+                </div>
+                {billboards.map((b, i) => (
+                    <a key={b.n} className={`ax-row ax-row-billboard ${i % 2 ? 'ax-row-alt' : ''}`} href={b.href} target="_blank" rel="noreferrer">
+                        <span className="ax-row-head">
+                            <span className="ax-row-n">({b.n})</span>
+                            <span className="ax-row-title">{b.title}</span>
+                            <span className="ax-row-meta">{b.cat}</span>
+                        </span>
+                        <span className="ax-row-img"><img src={b.img} alt={b.alt} loading="lazy" /></span>
+                        <span className="ax-row-cta">Watch ↗</span>
+                    </a>
+                ))}
+            </section>
+
+            <section className="ax-section">
+                <div className="ax-section-head">
                     <h2 className="ax-section-title">Behance index</h2>
                     <span className="ax-count">(011)</span>
                 </div>
@@ -212,7 +241,7 @@ export function App() {
                     <a href="https://www.instagram.com/bahaa_atia_/" target="_blank" rel="noreferrer">Instagram</a>
                 </span>
             </footer>
-            <p className="closing">27 pieces, work checked 29 Nov 2026. Videos open on Vimeo and Instagram; projects open on Behance.</p>
+            <p className="closing">30 pieces, work checked 29 Nov 2026. Videos open on Vimeo and Instagram; projects open on Behance.</p>
         </main>
     );
 }
