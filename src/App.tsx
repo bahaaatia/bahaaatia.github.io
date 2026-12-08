@@ -36,6 +36,7 @@ const vimeoUnOutro = 'https://i.vimeocdn.com/video/2234667686-67fcd61d51eb8fda56
 // Posters for the two new logo pieces, served from the Vimeo thumbnails.
 const vimeoBrief = 'https://i.vimeocdn.com/video/2235062653-b0eba3b39373d1262a9b9fcac6fd9970f587c92fad87f5b4ca7541752b49c436-d_640';
 const vimeoBgk = 'https://i.vimeocdn.com/video/2235064028-eb82311e2b1175ba19629c8fc39425648f4d66ed5bb61761f0c96caa9d11860a-d_640';
+const vimeoMouled = 'https://i.vimeocdn.com/video/2235074844-a322db91af49cd05a05aeb08c2d78864abb9b2c5493eb24e3265ed377150658c-d_640';
 
 const collage = [
     { src: pixelGames, alt: 'Neon arcade scene from the Pixel Games campaign', h: 210 },
@@ -54,40 +55,41 @@ const works: Work[] = [
         n: '001', title: 'Baic', cat: 'Motion graphics', href: 'https://vimeo.com/1251626809', link: 'Watch 1', img: vimeoBaic, alt: 'White BAIC sedan lit against a dark red background',
         more: [{ href: 'https://vimeo.com/1253270651', label: 'Watch 2', img: vimeoBaicX55e, alt: 'BAIC X55e badge glowing on a dark background' }],
     },
+    { n: '002', title: 'El Mouled El Nabawy', cat: 'Cultural film', href: 'https://vimeo.com/1253558655', link: 'Watch', img: vimeoMouled, alt: 'Black and white frame of a tanoura dancer spinning in front of a crowd' },
     {
-        n: '002', title: 'United Nations', cat: 'Commercial', href: 'https://vimeo.com/1169858896', link: 'Watch 1', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece',
+        n: '003', title: 'United Nations', cat: 'Commercial', href: 'https://vimeo.com/1169858896', link: 'Watch 1', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece',
         more: [
             { href: 'https://vimeo.com/1253286350', label: 'Watch 2', img: vimeoUnIntro, alt: 'Illustrated still of a woman holding cotton, from the UN podcast intro' },
             { href: 'https://vimeo.com/1253286351', label: 'Watch 3', img: vimeoUnOutro, alt: 'United Nations emblem in blue, from the UN podcast outro' },
         ],
     },
-    { n: '003', title: 'Etlaq', cat: 'Product launch', href: 'https://www.instagram.com/reel/DduGRyxIiwt/', link: 'Watch', img: igEtlaq, alt: 'Dashboard over a starry sky, Etlaq launch animation' },
-    { n: '004', title: 'Saudi Foundation Day', cat: 'Brand film', href: 'https://vimeo.com/914761392', link: 'Watch', img: vimeoFoundation, alt: 'Aged parchment frame with the year 1789' },
-    { n: '005', title: 'El Brief El Mokheef', cat: 'Logo animation', href: 'https://vimeo.com/1253549618', link: 'Watch', img: vimeoBrief, alt: 'Black graffiti-style logo mark on red with white speed lines' },
-    { n: '006', title: 'Rawnk', cat: '2D animation', href: 'https://vimeo.com/919043571', link: 'Watch', img: vimeoRawnk, alt: 'Black and white illustrated character' },
-    { n: '007', title: 'Bridgestone KSA 75 Years', cat: 'Commercial', href: 'https://www.instagram.com/reel/DPjdELtDIhK/', link: 'Watch', img: igBridgestone, alt: 'Tyre on a mountain road with Arabic lettering' },
-    { n: '008', title: 'The Journey of the Marketing Ball', cat: 'Explainer', href: 'https://vimeo.com/948289984', link: 'Watch', img: vimeoMarketingBall, alt: 'Dark interface panels and icons' },
-    { n: '009', title: 'ACE, Behind the Process', cat: 'Process film', href: 'https://www.instagram.com/p/DdW4kDMCEc8/', link: 'Watch', img: igAce, alt: 'Dark title card reading ACE Story' },
-    { n: '010', title: 'Summer Collage', cat: 'Experiment', href: 'https://vimeo.com/1005568426', link: 'Watch', img: summerCollage, alt: 'Bright yellow collage with flamingos' },
-    { n: '011', title: 'dwd Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1035888190', link: 'Watch', img: vimeoDwd, alt: 'Pink brushstroke shapes over black' },
-    { n: '012', title: 'Art with dwd Agency', cat: 'Brand content', href: 'https://www.instagram.com/p/DJHtgt4Il4A/', link: 'Watch', img: igDwd, alt: 'Collage of padel photos and stickers' },
-    { n: '013', title: 'ACE 50 Years', cat: 'Experiment', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
-    { n: '014', title: 'A Little Game', cat: 'Experiment', href: 'https://vimeo.com/841236568', link: 'Watch', img: vimeoGame, alt: 'Neon game screen reading choose the animal' },
-    { n: '015', title: 'BGK Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1253551021', link: 'Watch', img: vimeoBgk, alt: 'White letterforms on black, from the BGK logo animation' },
+    { n: '004', title: 'Etlaq', cat: 'Product launch', href: 'https://www.instagram.com/reel/DduGRyxIiwt/', link: 'Watch', img: igEtlaq, alt: 'Dashboard over a starry sky, Etlaq launch animation' },
+    { n: '005', title: 'Saudi Foundation Day', cat: 'Brand film', href: 'https://vimeo.com/914761392', link: 'Watch', img: vimeoFoundation, alt: 'Aged parchment frame with the year 1789' },
+    { n: '006', title: 'El Brief El Mokheef', cat: 'Logo animation', href: 'https://vimeo.com/1253549618', link: 'Watch', img: vimeoBrief, alt: 'Black graffiti-style logo mark on red with white speed lines' },
+    { n: '007', title: 'Rawnk', cat: '2D animation', href: 'https://vimeo.com/919043571', link: 'Watch', img: vimeoRawnk, alt: 'Black and white illustrated character' },
+    { n: '008', title: 'Bridgestone KSA 75 Years', cat: 'Commercial', href: 'https://www.instagram.com/reel/DPjdELtDIhK/', link: 'Watch', img: igBridgestone, alt: 'Tyre on a mountain road with Arabic lettering' },
+    { n: '009', title: 'The Journey of the Marketing Ball', cat: 'Explainer', href: 'https://vimeo.com/948289984', link: 'Watch', img: vimeoMarketingBall, alt: 'Dark interface panels and icons' },
+    { n: '010', title: 'ACE, Behind the Process', cat: 'Process film', href: 'https://www.instagram.com/p/DdW4kDMCEc8/', link: 'Watch', img: igAce, alt: 'Dark title card reading ACE Story' },
+    { n: '011', title: 'Summer Collage', cat: 'Experiment', href: 'https://vimeo.com/1005568426', link: 'Watch', img: summerCollage, alt: 'Bright yellow collage with flamingos' },
+    { n: '012', title: 'dwd Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1035888190', link: 'Watch', img: vimeoDwd, alt: 'Pink brushstroke shapes over black' },
+    { n: '013', title: 'Art with dwd Agency', cat: 'Brand content', href: 'https://www.instagram.com/p/DJHtgt4Il4A/', link: 'Watch', img: igDwd, alt: 'Collage of padel photos and stickers' },
+    { n: '014', title: 'ACE 50 Years', cat: 'Experiment', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
+    { n: '015', title: 'A Little Game', cat: 'Experiment', href: 'https://vimeo.com/841236568', link: 'Watch', img: vimeoGame, alt: 'Neon game screen reading choose the animal' },
+    { n: '016', title: 'BGK Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1253551021', link: 'Watch', img: vimeoBgk, alt: 'White letterforms on black, from the BGK logo animation' },
 ];
 
 const index = [
-    { n: '016', title: 'Padel H | Art direction & visualizing', href: 'https://www.behance.net/gallery/211357445/Padel-H-Art-direction-visualizing', img: padelH, alt: 'Padel H brand cover' },
-    { n: '017', title: 'Social Media Posters 2023', href: 'https://www.behance.net/gallery/200879987/SOCIAL-MEDIA-POSTERS-2023', img: socialPosters, alt: 'Orange poster with graffiti lettering' },
-    { n: '018', title: 'Out of my mind', href: 'https://www.behance.net/gallery/213984133/Out-of-my-mind', img: outOfMyMind, alt: 'Dark occult artwork with a horned figure' },
-    { n: '019', title: 'A Minimal Glow Art Experience', href: 'https://www.behance.net/gallery/199038425/A-Minimal-Glow-Art-Experience', img: minimalGlow, alt: 'Glowing planet in a dark scene' },
-    { n: '020', title: 'A Journey with Rawnak Agency', href: 'https://www.behance.net/gallery/196881493/A-JOURNEY-WITH-RAWNAK-AGENCY', img: rawnakAgency, alt: 'Black and white illustrated cover' },
-    { n: '021', title: 'Transition Presentation Video', href: 'https://www.behance.net/gallery/197283287/Transition-presentation-video', img: transitionPresentation, alt: 'Snowy forest from above' },
-    { n: '022', title: 'Foundation Day Video', href: 'https://www.behance.net/gallery/194716759/Foundation-Day-Video', img: foundationDayGif, alt: 'Sepia historical map artwork' },
-    { n: '023', title: 'Pixel Games Campaign', href: 'https://www.behance.net/gallery/191324921/Pixel-Games-Campaign', img: pixelGames, alt: 'Neon arcade scene' },
-    { n: '024', title: '24 Hours Campaign', href: 'https://www.behance.net/gallery/198392839/24-Hours-Campaign', img: hours24, alt: 'Blue cover with 24 Hours lettering' },
-    { n: '025', title: 'Mowarred Campain', href: 'https://www.behance.net/gallery/197351197/Mowarred-Campain', img: mowarred, alt: 'Illustrated man at a desk' },
-    { n: '026', title: 'Re Animation Henkel', href: 'https://www.behance.net/gallery/159058043/Re-Animation-Henkel', img: henkel, alt: 'Dark frame with a red square' },
+    { n: '017', title: 'Padel H | Art direction & visualizing', href: 'https://www.behance.net/gallery/211357445/Padel-H-Art-direction-visualizing', img: padelH, alt: 'Padel H brand cover' },
+    { n: '018', title: 'Social Media Posters 2023', href: 'https://www.behance.net/gallery/200879987/SOCIAL-MEDIA-POSTERS-2023', img: socialPosters, alt: 'Orange poster with graffiti lettering' },
+    { n: '019', title: 'Out of my mind', href: 'https://www.behance.net/gallery/213984133/Out-of-my-mind', img: outOfMyMind, alt: 'Dark occult artwork with a horned figure' },
+    { n: '020', title: 'A Minimal Glow Art Experience', href: 'https://www.behance.net/gallery/199038425/A-Minimal-Glow-Art-Experience', img: minimalGlow, alt: 'Glowing planet in a dark scene' },
+    { n: '021', title: 'A Journey with Rawnak Agency', href: 'https://www.behance.net/gallery/196881493/A-JOURNEY-WITH-RAWNAK-AGENCY', img: rawnakAgency, alt: 'Black and white illustrated cover' },
+    { n: '022', title: 'Transition Presentation Video', href: 'https://www.behance.net/gallery/197283287/Transition-presentation-video', img: transitionPresentation, alt: 'Snowy forest from above' },
+    { n: '023', title: 'Foundation Day Video', href: 'https://www.behance.net/gallery/194716759/Foundation-Day-Video', img: foundationDayGif, alt: 'Sepia historical map artwork' },
+    { n: '024', title: 'Pixel Games Campaign', href: 'https://www.behance.net/gallery/191324921/Pixel-Games-Campaign', img: pixelGames, alt: 'Neon arcade scene' },
+    { n: '025', title: '24 Hours Campaign', href: 'https://www.behance.net/gallery/198392839/24-Hours-Campaign', img: hours24, alt: 'Blue cover with 24 Hours lettering' },
+    { n: '026', title: 'Mowarred Campain', href: 'https://www.behance.net/gallery/197351197/Mowarred-Campain', img: mowarred, alt: 'Illustrated man at a desk' },
+    { n: '027', title: 'Re Animation Henkel', href: 'https://www.behance.net/gallery/159058043/Re-Animation-Henkel', img: henkel, alt: 'Dark frame with a red square' },
 ];
 
 const facts = [
@@ -130,7 +132,7 @@ export function App() {
             <section className="ax-section">
                 <div className="ax-section-head">
                     <h2 className="ax-section-title">Selected works</h2>
-                    <span className="ax-count">(015)</span>
+                    <span className="ax-count">(016)</span>
                 </div>
                 {works.map((w, i) =>
                     w.more ? (
@@ -210,7 +212,7 @@ export function App() {
                     <a href="https://www.instagram.com/bahaa_atia_/" target="_blank" rel="noreferrer">Instagram</a>
                 </span>
             </footer>
-            <p className="closing">26 pieces, work checked 29 Nov 2026. Videos open on Vimeo and Instagram; projects open on Behance.</p>
+            <p className="closing">27 pieces, work checked 29 Nov 2026. Videos open on Vimeo and Instagram; projects open on Behance.</p>
         </main>
     );
 }
