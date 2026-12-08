@@ -43,31 +43,31 @@ const collage = [
 ];
 
 type Extra = { href: string; label: string; img: string; alt: string };
-type Work = { n: string; title: string; cat: string; year: string; href: string; link: string; img: string; alt: string; more?: Extra[] };
+type Work = { n: string; title: string; cat: string; href: string; link: string; img: string; alt: string; more?: Extra[] };
 
 const works: Work[] = [
     {
-        n: '001', title: 'Baic', cat: 'Motion graphics', year: '2026', href: 'https://vimeo.com/1251626809', link: 'Watch 1', img: vimeoBaic, alt: 'White BAIC sedan lit against a dark red background',
+        n: '001', title: 'Baic', cat: 'Motion graphics', href: 'https://vimeo.com/1251626809', link: 'Watch 1', img: vimeoBaic, alt: 'White BAIC sedan lit against a dark red background',
         more: [{ href: 'https://vimeo.com/1253270651', label: 'Watch 2', img: vimeoBaicX55e, alt: 'BAIC X55e badge glowing on a dark background' }],
     },
     {
-        n: '002', title: 'United Nations', cat: 'Commercial', year: '2025', href: 'https://vimeo.com/1169858896', link: 'Watch 1', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece',
+        n: '002', title: 'United Nations', cat: 'Commercial', href: 'https://vimeo.com/1169858896', link: 'Watch 1', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece',
         more: [
             { href: 'https://vimeo.com/1253286350', label: 'Watch 2', img: vimeoUnIntro, alt: 'Illustrated still of a woman holding cotton, from the UN podcast intro' },
             { href: 'https://vimeo.com/1253286351', label: 'Watch 3', img: vimeoUnOutro, alt: 'United Nations emblem in blue, from the UN podcast outro' },
         ],
     },
-    { n: '003', title: 'Etlaq', cat: 'Product launch', year: '2026', href: 'https://www.instagram.com/reel/DduGRyxIiwt/', link: 'Watch', img: igEtlaq, alt: 'Dashboard over a starry sky, Etlaq launch animation' },
-    { n: '004', title: 'Saudi Foundation Day', cat: 'Brand film', year: '2024', href: 'https://vimeo.com/914761392', link: 'Watch', img: vimeoFoundation, alt: 'Aged parchment frame with the year 1789' },
-    { n: '005', title: 'Rawnk', cat: '2D animation', year: '2024', href: 'https://vimeo.com/919043571', link: 'Watch', img: vimeoRawnk, alt: 'Black and white illustrated character' },
-    { n: '006', title: 'Bridgestone KSA 75 Years', cat: 'Commercial', year: '2025', href: 'https://www.instagram.com/reel/DPjdELtDIhK/', link: 'Watch', img: igBridgestone, alt: 'Tyre on a mountain road with Arabic lettering' },
-    { n: '007', title: 'The Journey of the Marketing Ball', cat: 'Explainer', year: '2024', href: 'https://vimeo.com/948289984', link: 'Watch', img: vimeoMarketingBall, alt: 'Dark interface panels and icons' },
-    { n: '008', title: 'ACE, Behind the Process', cat: 'Process film', year: '2026', href: 'https://www.instagram.com/p/DdW4kDMCEc8/', link: 'Watch', img: igAce, alt: 'Dark title card reading ACE Story' },
-    { n: '009', title: 'Summer Collage', cat: 'Experiment', year: '2024', href: 'https://vimeo.com/1005568426', link: 'Watch', img: summerCollage, alt: 'Bright yellow collage with flamingos' },
-    { n: '010', title: 'dwd Logo Animation', cat: 'Logo animation', year: '2024', href: 'https://vimeo.com/1035888190', link: 'Watch', img: vimeoDwd, alt: 'Pink brushstroke shapes over black' },
-    { n: '011', title: 'Art with dwd Agency', cat: 'Brand content', year: '2025', href: 'https://www.instagram.com/p/DJHtgt4Il4A/', link: 'Watch', img: igDwd, alt: 'Collage of padel photos and stickers' },
-    { n: '012', title: 'ACE 50 Years', cat: 'Experiment', year: '2025', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
-    { n: '013', title: 'A Little Game', cat: 'Experiment', year: '2023', href: 'https://vimeo.com/841236568', link: 'Watch', img: vimeoGame, alt: 'Neon game screen reading choose the animal' },
+    { n: '003', title: 'Etlaq', cat: 'Product launch', href: 'https://www.instagram.com/reel/DduGRyxIiwt/', link: 'Watch', img: igEtlaq, alt: 'Dashboard over a starry sky, Etlaq launch animation' },
+    { n: '004', title: 'Saudi Foundation Day', cat: 'Brand film', href: 'https://vimeo.com/914761392', link: 'Watch', img: vimeoFoundation, alt: 'Aged parchment frame with the year 1789' },
+    { n: '005', title: 'Rawnk', cat: '2D animation', href: 'https://vimeo.com/919043571', link: 'Watch', img: vimeoRawnk, alt: 'Black and white illustrated character' },
+    { n: '006', title: 'Bridgestone KSA 75 Years', cat: 'Commercial', href: 'https://www.instagram.com/reel/DPjdELtDIhK/', link: 'Watch', img: igBridgestone, alt: 'Tyre on a mountain road with Arabic lettering' },
+    { n: '007', title: 'The Journey of the Marketing Ball', cat: 'Explainer', href: 'https://vimeo.com/948289984', link: 'Watch', img: vimeoMarketingBall, alt: 'Dark interface panels and icons' },
+    { n: '008', title: 'ACE, Behind the Process', cat: 'Process film', href: 'https://www.instagram.com/p/DdW4kDMCEc8/', link: 'Watch', img: igAce, alt: 'Dark title card reading ACE Story' },
+    { n: '009', title: 'Summer Collage', cat: 'Experiment', href: 'https://vimeo.com/1005568426', link: 'Watch', img: summerCollage, alt: 'Bright yellow collage with flamingos' },
+    { n: '010', title: 'dwd Logo Animation', cat: 'Logo animation', href: 'https://vimeo.com/1035888190', link: 'Watch', img: vimeoDwd, alt: 'Pink brushstroke shapes over black' },
+    { n: '011', title: 'Art with dwd Agency', cat: 'Brand content', href: 'https://www.instagram.com/p/DJHtgt4Il4A/', link: 'Watch', img: igDwd, alt: 'Collage of padel photos and stickers' },
+    { n: '012', title: 'ACE 50 Years', cat: 'Experiment', href: 'https://www.instagram.com/reel/DPtyKtwCHxY/', link: 'Watch', img: igMakingArt, alt: 'Dark frame with a 50 mark' },
+    { n: '013', title: 'A Little Game', cat: 'Experiment', href: 'https://vimeo.com/841236568', link: 'Watch', img: vimeoGame, alt: 'Neon game screen reading choose the animal' },
 ];
 
 const index = [
@@ -132,7 +132,7 @@ export function App() {
                             <div className="ax-row-head">
                                 <span className="ax-row-n">({w.n})</span>
                                 <a className="ax-row-title" href={w.href} target="_blank" rel="noreferrer">{w.title}</a>
-                                <span className="ax-row-meta">{w.cat}<br />{w.year}</span>
+                                <span className="ax-row-meta">{w.cat}</span>
                             </div>
                             <div className="ax-row-films">
                                 <a className="ax-row-film" href={w.href} target="_blank" rel="noreferrer">
@@ -152,7 +152,7 @@ export function App() {
                             <span className="ax-row-head">
                                 <span className="ax-row-n">({w.n})</span>
                                 <span className="ax-row-title">{w.title}</span>
-                                <span className="ax-row-meta">{w.cat}<br />{w.year}</span>
+                                <span className="ax-row-meta">{w.cat}</span>
                             </span>
                             <span className="ax-row-img"><img src={w.img} alt={w.alt} loading="lazy" /></span>
                             <span className="ax-row-cta">{w.link} ↗</span>
