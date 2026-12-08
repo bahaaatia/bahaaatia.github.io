@@ -89,17 +89,17 @@ const works: Work[] = [
 ];
 
 const index = [
-    { n: '020', title: 'Padel H | Art direction & visualizing', href: 'https://www.behance.net/gallery/211357445/Padel-H-Art-direction-visualizing', img: padelH, alt: 'Padel H brand cover' },
-    { n: '021', title: 'Social Media Posters 2023', href: 'https://www.behance.net/gallery/200879987/SOCIAL-MEDIA-POSTERS-2023', img: socialPosters, alt: 'Orange poster with graffiti lettering' },
-    { n: '022', title: 'Out of my mind', href: 'https://www.behance.net/gallery/213984133/Out-of-my-mind', img: outOfMyMind, alt: 'Dark occult artwork with a horned figure' },
-    { n: '023', title: 'A Minimal Glow Art Experience', href: 'https://www.behance.net/gallery/199038425/A-Minimal-Glow-Art-Experience', img: minimalGlow, alt: 'Glowing planet in a dark scene' },
-    { n: '024', title: 'A Journey with Rawnak Agency', href: 'https://www.behance.net/gallery/196881493/A-JOURNEY-WITH-RAWNAK-AGENCY', img: rawnakAgency, alt: 'Black and white illustrated cover' },
-    { n: '025', title: 'Transition Presentation Video', href: 'https://www.behance.net/gallery/197283287/Transition-presentation-video', img: transitionPresentation, alt: 'Snowy forest from above' },
-    { n: '026', title: 'Foundation Day Video', href: 'https://www.behance.net/gallery/194716759/Foundation-Day-Video', img: foundationDayGif, alt: 'Sepia historical map artwork' },
-    { n: '027', title: 'Pixel Games Campaign', href: 'https://www.behance.net/gallery/191324921/Pixel-Games-Campaign', img: pixelGames, alt: 'Neon arcade scene' },
-    { n: '028', title: '24 Hours Campaign', href: 'https://www.behance.net/gallery/198392839/24-Hours-Campaign', img: hours24, alt: 'Blue cover with 24 Hours lettering' },
-    { n: '029', title: 'Mowarred Campain', href: 'https://www.behance.net/gallery/197351197/Mowarred-Campain', img: mowarred, alt: 'Illustrated man at a desk' },
-    { n: '030', title: 'Re Animation Henkel', href: 'https://www.behance.net/gallery/159058043/Re-Animation-Henkel', img: henkel, alt: 'Dark frame with a red square' },
+    { n: '018', title: 'Padel H | Art direction & visualizing', href: 'https://www.behance.net/gallery/211357445/Padel-H-Art-direction-visualizing', img: padelH, alt: 'Padel H brand cover' },
+    { n: '019', title: 'Social Media Posters 2023', href: 'https://www.behance.net/gallery/200879987/SOCIAL-MEDIA-POSTERS-2023', img: socialPosters, alt: 'Orange poster with graffiti lettering' },
+    { n: '020', title: 'Out of my mind', href: 'https://www.behance.net/gallery/213984133/Out-of-my-mind', img: outOfMyMind, alt: 'Dark occult artwork with a horned figure' },
+    { n: '021', title: 'A Minimal Glow Art Experience', href: 'https://www.behance.net/gallery/199038425/A-Minimal-Glow-Art-Experience', img: minimalGlow, alt: 'Glowing planet in a dark scene' },
+    { n: '022', title: 'A Journey with Rawnak Agency', href: 'https://www.behance.net/gallery/196881493/A-JOURNEY-WITH-RAWNAK-AGENCY', img: rawnakAgency, alt: 'Black and white illustrated cover' },
+    { n: '023', title: 'Transition Presentation Video', href: 'https://www.behance.net/gallery/197283287/Transition-presentation-video', img: transitionPresentation, alt: 'Snowy forest from above' },
+    { n: '024', title: 'Foundation Day Video', href: 'https://www.behance.net/gallery/194716759/Foundation-Day-Video', img: foundationDayGif, alt: 'Sepia historical map artwork' },
+    { n: '025', title: 'Pixel Games Campaign', href: 'https://www.behance.net/gallery/191324921/Pixel-Games-Campaign', img: pixelGames, alt: 'Neon arcade scene' },
+    { n: '026', title: '24 Hours Campaign', href: 'https://www.behance.net/gallery/198392839/24-Hours-Campaign', img: hours24, alt: 'Blue cover with 24 Hours lettering' },
+    { n: '027', title: 'Mowarred Campain', href: 'https://www.behance.net/gallery/197351197/Mowarred-Campain', img: mowarred, alt: 'Illustrated man at a desk' },
+    { n: '028', title: 'Re Animation Henkel', href: 'https://www.behance.net/gallery/159058043/Re-Animation-Henkel', img: henkel, alt: 'Dark frame with a red square' },
 ];
 
 const facts = [
