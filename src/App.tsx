@@ -117,7 +117,7 @@ export function App() {
         <main className="page">
             <div className="ax-topbar">
                 <span>Bahaa Atia©</span>
-                <span className="ax-topbar-mid">Motion Designer &amp; AI Video Generator</span>
+                <span className="ax-topbar-mid">Motion Designer, Video Editor &amp; AI Video Generator</span>
                 <span>Cairo, EG</span>
             </div>
 
@@ -128,13 +128,13 @@ export function App() {
             </div>
 
             <header className="ax-hero">
-                <p className="ax-hero-kicker">motion designer &amp; AI video generator</p>
+                <p className="ax-hero-kicker">motion designer, video editor &amp; ai video generator</p>
                 <h1 className="ax-wordmark">Bahaa<br />Atia<sup className="ax-reg">©</sup></h1>
                 <div className="ax-intro">
                     <p className="ax-micro">Bahaa Atia©</p>
                     <p className="ax-intro-text">
                         A senior motion designer partnering with brands and agencies to create
-                        distinctive work through design, movement, AI video generation and creative experimentation.
+                        distinctive work through design, movement, video editing, AI video generation and creative experimentation.
                     </p>
                 </div>
             </header>
@@ -198,7 +198,7 @@ export function App() {
                 <div className="ax-section-head">
                     <h2 className="ax-section-title">About</h2>
                 </div>
-                <p className="ax-about-line">Motion graphic designer and AI video generator with 7+ years of experience crafting brand films, campaign animation and social media content for international and regional clients.</p>
+                <p className="ax-about-line">Motion graphic designer, video editor and AI video generator with 7+ years of experience crafting brand films, campaign animation, video editing and social media content for international and regional clients.</p>
                 <div className="ax-facts">
                     {facts.map((f) => (
                         <div key={f.k} className="ax-fact">
