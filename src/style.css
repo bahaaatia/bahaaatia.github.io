@@ -164,3 +164,7 @@ h1.ax-wordmark, h2.ax-section-title { color: #111312; }
 /* Standalone page wrapper (replaces the host's FileCard) */
 .page { max-width: 1280px; margin: 0 auto; padding: 24px; box-sizing: border-box; }
 .closing { font-size: 12px; line-height: 18px; opacity: 0.6; margin: 24px 0 0; }
+
+/* Billboard rows: the reels are vertical, so the poster keeps its own ratio */
+.ax-row-billboard .ax-row-img { width: min(100%, 340px); }
+.ax-row-billboard .ax-row-img img { aspect-ratio: auto; }
