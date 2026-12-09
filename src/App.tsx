@@ -121,12 +121,6 @@ export function App() {
                 <span>Cairo, EG</span>
             </div>
 
-            <div className="ax-collage" aria-label="Frames from selected work">
-                {collage.map((c) => (
-                    <img key={c.alt} src={c.src} alt={c.alt} style={{ height: c.h }} loading="lazy" />
-                ))}
-            </div>
-
             <header className="ax-hero">
                 <p className="ax-hero-kicker">motion designer &amp; AI video generator</p>
                 <h1 className="ax-wordmark">Bahaa<br />Atia<sup className="ax-reg">©</sup></h1>
@@ -138,6 +132,12 @@ export function App() {
                     </p>
                 </div>
             </header>
+
+            <div className="ax-collage" aria-label="Frames from selected work">
+                {collage.map((c) => (
+                    <img key={c.alt} src={c.src} alt={c.alt} style={{ height: c.h }} loading="lazy" />
+                ))}
+            </div>
 
             <section className="ax-section">
                 <div className="ax-section-head">
