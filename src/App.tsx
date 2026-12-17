@@ -41,6 +41,10 @@ const vimeoBrief = 'https://i.vimeocdn.com/video/2235062653-b0eba3b39373d1262a9b
 const vimeoBgk = 'https://i.vimeocdn.com/video/2235064028-eb82311e2b1175ba19629c8fc39425648f4d66ed5bb61761f0c96caa9d11860a-d_640';
 const vimeoMouled = 'https://i.vimeocdn.com/video/2235074844-a322db91af49cd05a05aeb08c2d78864abb9b2c5493eb24e3265ed377150658c-d_640';
 
+// Posters for the two new BAIC X7 films, served from the Vimeo thumbnails.
+const vimeoBaicX7Interior = 'https://i.vimeocdn.com/video/2238896586-3f0c4c738c177d5acb94d99329d9e12523291eb2e4938c03f020be0fe14f71ac-d_640';
+const vimeoBaicX7Desert = 'https://i.vimeocdn.com/video/2238896799-c24879d7e9412c06fff9708b2389c9976936a44a1452d82cd5320187cc63b70a-d_640';
+
 const collage = [
     { src: pixelGames, alt: 'Neon arcade scene from the Pixel Games campaign', h: 210 },
     { src: minimalGlow, alt: 'Glowing planet in a dark minimal scene', h: 260 },
@@ -56,7 +60,11 @@ type Work = { n: string; title: string; cat: string; href: string; link: string;
 const works: Work[] = [
     {
         n: '001', title: 'Baic', cat: 'Motion graphics', href: 'https://vimeo.com/1251626809', link: 'Watch 1', img: vimeoBaic, alt: 'White BAIC sedan lit against a dark red background',
-        more: [{ href: 'https://vimeo.com/1253270651', label: 'Watch 2', img: vimeoBaicX55e, alt: 'BAIC X55e badge glowing on a dark background' }],
+        more: [
+            { href: 'https://vimeo.com/1253270651', label: 'Watch 2', img: vimeoBaicX55e, alt: 'BAIC X55e badge glowing on a dark background' },
+            { href: 'https://vimeo.com/1256195983', label: 'Watch 3', img: vimeoBaicX7Interior, alt: 'BAIC X7 SUV lit against a black backdrop, from the X7 interior reveal film' },
+            { href: 'https://vimeo.com/1256195982', label: 'Watch 4', img: vimeoBaicX7Desert, alt: 'Desert road curving between sandstone cliffs at dusk, from the X7 desert drive film' },
+        ],
     },
     {
         n: '002', title: 'United Nations', cat: 'Commercial', href: 'https://vimeo.com/1169858896', link: 'Watch 1', img: igUn, alt: 'UN emblem on blue, from the 80 years celebration piece',
